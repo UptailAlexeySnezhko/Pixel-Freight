@@ -2,6 +2,6 @@
 
 Здесь лежат только готовые сборки игры для Android.
 
-[Скачать последнюю версию (0.9.2)](https://github.com/uptailalexeysnezhko/pixel-freight/raw/HEAD/pixel-freight.apk)
+[Скачать последнюю версию (0.9.3)](https://github.com/uptailalexeysnezhko/pixel-freight/raw/HEAD/pixel-freight.apk)
 
 Если Android спросит, разрешите браузеру установку из этого источника.
