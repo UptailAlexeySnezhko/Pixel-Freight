@@ -1,0 +1,26 @@
+{
+ "code": 95,
+ "name": "0.16.3",
+ "apk": {
+  "file": "pixel-freight.apk",
+  "size": 30889378,
+  "sha256": "b9c9a24c01121fb898f2066f3cdd212c583a2b23390d6e3230f7af0f7ba495e1"
+ },
+ "packs": [
+  {
+   "file": "kesh/mashiny-25431f77.pck",
+   "size": 43123976,
+   "sha256": "25431f77521ec103cade71f6512538be80727e77e4d0abceaed8ee92b3745bb9"
+  },
+  {
+   "file": "kesh/mesta-19c314f2.pck",
+   "size": 19632488,
+   "sha256": "19c314f239e7cc14c645bd7bb0766815d73da2b0757d2c46b27570cdaadf8936"
+  },
+  {
+   "file": "kesh/zvuk-958a9823.pck",
+   "size": 11507827,
+   "sha256": "958a9823b19713ce32b6de59c26e6a036e46f0f04b81a0eebb6618d4dd0c359f"
+  }
+ ]
+}
