@@ -1,10 +1,10 @@
 {
- "code": 105,
- "name": "0.20.1",
+ "code": 106,
+ "name": "0.20.2",
  "apk": {
   "file": "pixel-freight.apk",
-  "size": 31207280,
-  "sha256": "19fff0f9b18d39193a16119170be4d1c9331ad0f7bda6de2dd44cb5a534cc9f1"
+  "size": 31207466,
+  "sha256": "b17bbf335ebe97c0bc3f6685e3652aefeb16579f570f0fd60d872935322e4fa9"
  },
  "packs": [
   {
