@@ -1,10 +1,10 @@
 {
- "code": 108,
- "name": "0.21.0",
+ "code": 109,
+ "name": "0.22.0",
  "apk": {
   "file": "pixel-freight.apk",
-  "size": 31224154,
-  "sha256": "627f49b0b9181e137bcd0f41eafae415126c134ee0451e7e89a1f71a39d10920"
+  "size": 31277059,
+  "sha256": "e08ac7685abadac7b8229f66cb6b0049961f4ce5fb73c6c8fde29f5adccd1779"
  },
  "packs": [
   {
@@ -46,6 +46,11 @@
    "file": "kesh/dobavka-8d7af691.pck",
    "size": 109864,
    "sha256": "8d7af691549c428ddf145fff332dac3da4c9e8344ef12d41df2e8c42485ca347"
+  },
+  {
+   "file": "kesh/dobavka-80b112d8.pck",
+   "size": 1954855,
+   "sha256": "80b112d8be0a5c26a4f6499690ad847fa4aa3b7ba05ba733f0612f0721aca3aa"
   }
  ]
 }
