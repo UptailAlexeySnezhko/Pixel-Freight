@@ -1,7 +1,7 @@
 # Pixel Freight
 
-Здесь лежат только готовые сборки игры для Android. При первом запуске нужен интернет: игра сама скачает графику и звук, около 84 МБ.
+Здесь лежат только готовые сборки игры для Android. При первом запуске нужен интернет: игра сама скачает графику и звук, около 85 МБ.
 
-[Скачать последнюю версию (0.18.0)](https://github.com/uptailalexeysnezhko/pixel-freight/raw/HEAD/pixel-freight.apk)
+[Скачать последнюю версию (0.18.1)](https://github.com/uptailalexeysnezhko/pixel-freight/raw/HEAD/pixel-freight.apk)
 
 Если Android спросит, разрешите браузеру установку из этого источника.
